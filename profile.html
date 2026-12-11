@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Profile — Blessing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script>try { var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); document.documentElement.dataset.theme = t } catch (e) { }</script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body data-page="profile">
+  <header id="site-header"></header>
+  <main>
+    <div class="wrap page-head">
+      <h2 class="rv">My Profile</h2>
+      <p class="sub rv">Sedikit tentang siapa saya dan apa yang saya kuasai.</p>
+    </div>
+    <section class="section">
+      <div class="wrap about">
+        <div class="profile-card rv">
+          <div class="profile-frame">
+            <div class="profile-photo"><img src="img/me.png" alt="Blessing K. Zandroto" onerror="this.style.display='none'"></div>
+          </div>
+          <h3 class="profile-name">Blessing K. Zandroto</h3>
+          <span class="profile-role">Web Developer · UI/UX Designer</span>
+          <p class="profile-bio">Saya seorang mahasiswa/profesional yang berfokus pada pengembangan web dan
+            desain antarmuka. Saya suka mengubah ide menjadi tampilan yang jelas dan mudah digunakan. Ganti paragraf ini
+            dengan cerita singkat tentang dirimu.</p>
+        </div>
+        <div class="profile-details rv">
+          <div class="facts">
+            <div class="fact"><b data-count="3">0</b><small>Tahun belajar</small></div>
+            <div class="fact"><b data-count="12">0</b><small>Project selesai</small></div>
+            <div class="fact"><b data-count="6">0</b><small>Sertifikat</small></div>
+            <div class="fact"><b data-count="5">0</b><small>Klien / tim</small></div>
+          </div>
+          <div class="skills-card">
+            <h3>Keahlian</h3>
+            <div class="skill">
+              <div><span>HTML &amp; CSS</span><span>90%</span></div>
+              <div class="bar"><i data-w="90"></i></div>
+            </div>
+            <div class="skill">
+              <div><span>JavaScript</span><span>80%</span></div>
+              <div class="bar"><i data-w="80"></i></div>
+            </div>
+            <div class="skill">
+              <div><span>UI / UX Design</span><span>75%</span></div>
+              <div class="bar"><i data-w="75"></i></div>
+            </div>
+            <div class="skill">
+              <div><span>Database &amp; API</span><span>65%</span></div>
+              <div class="bar"><i data-w="65"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+
+</html>

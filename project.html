@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project — Blessing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script>try { var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); document.documentElement.dataset.theme = t } catch (e) { }</script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body data-page="project">
+  <header id="site-header"></header>
+  <main>
+    <div class="wrap page-head">
+      <h2 class="rv">Project</h2>
+      <p class="sub rv">Pilihan karya yang pernah saya kerjakan.</p>
+    </div>
+    <section class="section">
+      <div class="wrap">
+        <div class="filters rv">
+          <button class="chip on" data-f="all">Semua</button><button class="chip" data-f="web">Website</button>
+          <button class="chip" data-f="app">Aplikasi</button><button class="chip" data-f="design">Desain</button>
+        </div>
+        <div class="grid" id="projects">
+          <article class="card rv" data-c="web" data-preview="project"
+            data-desc="Website toko online untuk UMKM yang dilengkapi katalog produk interaktif, filter kategori, pencarian cepat, serta fitur keranjang belanja dengan perhitungan total otomatis dan ringkasan pesanan.">
+            <div class="thumb" style="--c1:#1e40af;--c2:#60a5fa"><img src="" alt="Toko Online UMKM" onerror="this.style.display='none'">Toko Online</div>
+            <div class="body">
+              <h3>Toko Online UMKM</h3>
+              <p>Website katalog produk dengan keranjang belanja.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div><button class="preview-btn"
+                type="button"><svg viewBox="0 0 24 24">
+                  <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>Preview &amp; Detail</button>
+            </div>
+          </article>
+          <article class="card rv" data-c="app" data-preview="project"
+            data-desc="Aplikasi manajemen tugas harian berbasis React yang mendukung pembuatan daftar prioritas, pengingat tenggat waktu, status progres tugas, dan sinkronisasi data secara real-time melalui REST API.">
+            <div class="thumb" style="--c1:#0b2a6b;--c2:#3b82f6"><img src="" alt="Aplikasi Catatan Tugas" onerror="this.style.display='none'">Task App</div>
+            <div class="body">
+              <h3>Aplikasi Catatan Tugas</h3>
+              <p>Pengatur tugas harian dengan pengingat.</p>
+              <div class="tags"><span>React</span><span>API</span></div><button class="preview-btn" type="button"><svg
+                  viewBox="0 0 24 24">
+                  <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>Preview &amp; Detail</button>
+            </div>
+          </article>
+          <article class="card rv" data-c="design" data-preview="project"
+            data-desc="Prototipe desain antarmuka aplikasi mobile layanan kesehatan di Figma, mencakup alur pendaftaran pasien, jadwal konsultasi dokter, rekam medis ringkas, serta sistem komponen UI yang konsisten.">
+            <div class="thumb" style="--c1:#2563eb;--c2:#bfdbfe"><img src="" alt="Desain Aplikasi Mobile" onerror="this.style.display='none'">Mobile UI</div>
+            <div class="body">
+              <h3>Desain Aplikasi Mobile</h3>
+              <p>Prototipe antarmuka layanan kesehatan.</p>
+              <div class="tags"><span>Figma</span><span>Prototype</span></div><button class="preview-btn"
+                type="button"><svg viewBox="0 0 24 24">
+                  <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>Preview &amp; Detail</button>
+            </div>
+          </article>
+          <article class="card rv" data-c="web" data-preview="project"
+            data-desc="Landing page responsif untuk acara kampus yang menampilkan jadwal pembicara, hitung mundur waktu acara, galeri dokumentasi, dan formulir pendaftaran peserta dengan animasi scroll yang halus.">
+            <div class="thumb" style="--c1:#172554;--c2:#2563eb"><img src="" alt="Landing Page Event" onerror="this.style.display='none'">Landing</div>
+            <div class="body">
+              <h3>Landing Page Event</h3>
+              <p>Halaman pendaftaran acara kampus.</p>
+              <div class="tags"><span>HTML</span><span>Animasi</span></div><button class="preview-btn"
+                type="button"><svg viewBox="0 0 24 24">
+                  <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>Preview &amp; Detail</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <div class="lb" id="proj-lb"><button class="lb-close" aria-label="Tutup">✕</button>
+      <div class="modal-box">
+        <div class="modal-media"></div>
+        <div class="modal-body"><span class="modal-cat"></span>
+          <h3></h3>
+          <p></p>
+          <div class="tags"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+
+</html>

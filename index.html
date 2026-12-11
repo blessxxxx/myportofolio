@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home — Blessing K. Zandroto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script>try { var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); document.documentElement.dataset.theme = t } catch (e) { }</script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body data-page="home">
+  <header id="site-header"></header>
+  <main>
+    <section class="hero-section">
+      <div class="wrap hero">
+        <div>
+          <p class="hello">HI, i'm</p>
+          <h1>Blessing K. Zandroto</h1>
+          <div class="role fx" style="--d:.9" id="role"></div>
+          <p class="lead fx" style="--d:1.05">Saya membangun produk digital yang rapi, cepat, dan nyaman dipakai. Lihat
+            karya dan perjalanan saya.</p>
+          <div class="cta fx" style="--d:1.2">
+            <a class="btn fill" href="project.html">Lihat Project</a>
+            <a class="btn line" href="contact.html">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="visual" aria-hidden="true">
+          <div class="ring r2"></div>
+          <div class="ring r1"></div>
+          <div class="avatar"><img src="img/me.png" alt="Blessing K. Zandroto"></div>
+          <span class="badge b1">HTML</span><span class="badge b2">CSS</span><span class="badge b3">JavaScript</span>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"></div>
+    </section>
+    <section class="quick">
+      <div class="wrap">
+        <h2 class="rv">Jelajahi</h2>
+        <div class="qgrid">
+          <a class="q rv" href="profile.html">
+            <h3>My Profile</h3>
+            <p>Tentang saya dan keahlian.</p>
+          </a>
+          <a class="q rv" href="certificate.html">
+            <h3>Certificate</h3>
+            <p>Sertifikat dan pelatihan.</p>
+          </a>
+          <a class="q rv" href="project.html">
+            <h3>Project</h3>
+            <p>Karya yang pernah dibuat.</p>
+          </a>
+          <a class="q rv" href="album.html">
+            <h3>Album</h3>
+            <p>Dokumentasi kegiatan.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+
+</html>
